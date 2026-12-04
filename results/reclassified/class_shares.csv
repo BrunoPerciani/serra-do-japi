@@ -1,0 +1,7 @@
+unit,class,label,percent,n_pixels,source
+Serra do Japi zone (A),1,Possible vegetation loss,2.0,158632,computed from data/sample_serra_do_japi.csv
+Serra do Japi zone (A),2,No significant change,94.5,158632,computed from data/sample_serra_do_japi.csv
+Serra do Japi zone (A),3,Possible vegetation gain,3.5,158632,computed from data/sample_serra_do_japi.csv
+Urban portion of Jundiaí (B),1,Possible vegetation loss,8.6,,reported in the paper (sample not in the repository)
+Urban portion of Jundiaí (B),2,No significant change,77.5,,reported in the paper (sample not in the repository)
+Urban portion of Jundiaí (B),3,Possible vegetation gain,13.9,,reported in the paper (sample not in the repository)

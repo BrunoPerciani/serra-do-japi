@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Geospatial Assessment of the Serra do Japi Preservation, Restoration, and Recovery Zone Conservation: code and data"
+type: software
+license: MIT
+repository-code: "https://github.com/BrunoPerciani/serra-do-japi"
+authors:
+  - family-names: Perciani
+    given-names: Bruno Zomignani
+    orcid: "https://orcid.org/0009-0009-4558-6301"
+    affiliation: "Universidade Federal do ABC (UFABC)"
+  - family-names: Nascimento
+    given-names: Victor Fernandez
+    orcid: "https://orcid.org/0000-0002-3311-8190"
+    affiliation: "Universidade Federal do ABC (UFABC)"
+  - family-names: Vasconcelos
+    given-names: Vitor Vieira
+    orcid: "https://orcid.org/0000-0002-3063-2776"
+    affiliation: "Universidade Federal do ABC (UFABC)"
+  - family-names: Werneck
+    given-names: Márcio de Souza
+    orcid: "https://orcid.org/0000-0001-7054-3295"
+    affiliation: "Universidade Federal do ABC (UFABC)"
+preferred-citation:
+  type: article
+  title: "Geospatial Assessment of the Serra do Japi Preservation, Restoration, and Recovery Zone Conservation through NDVI-based spatiotemporal analysis, Jundiaí, São Paulo, Brazil"
+  authors:
+    - family-names: Perciani
+      given-names: Bruno Zomignani
+      orcid: "https://orcid.org/0009-0009-4558-6301"
+    - family-names: Nascimento
+      given-names: Victor Fernandez
+      orcid: "https://orcid.org/0000-0002-3311-8190"
+    - family-names: Vasconcelos
+      given-names: Vitor Vieira
+      orcid: "https://orcid.org/0000-0002-3063-2776"
+    - family-names: Werneck
+      given-names: Márcio de Souza
+      orcid: "https://orcid.org/0000-0001-7054-3295"
+  journal: "Revista Brasileira de Cartografia"
+  volume: 77
+  year: 2025
+  doi: "10.14393/rbcv77n0a-79275"
+  issn: "1808-0936"
+  license: CC-BY-4.0
