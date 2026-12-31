@@ -90,7 +90,7 @@ Source of all figures: the authors (2024–2025).
 
 | Year | Output | Status |
 |---|---|---|
-| 2025 | Perciani, Nascimento, Vasconcelos & Werneck. *Geospatial Assessment of the Serra do Japi Preservation, Restoration, and Recovery Zone Conservation through NDVI-based spatiotemporal analysis, Jundiaí, São Paulo, Brazil*. Revista Brasileira de Cartografia, v. 77, special section GEOINFO 2025. [doi:10.14393/rbcv77n0a-79275](https://doi.org/10.14393/rbcv77n0a-79275) | Published |
+| 2025 | Perciani, Nascimento, Vasconcelos & Werneck. *Geospatial Evaluation of the Serra do Japi Environmental Conservation through Remote Sensing Approaches*. Revista Brasileira de Cartografia, v. 77, special section GEOINFO 2025. [doi:10.14393/rbcv77n0a-79275](https://doi.org/10.14393/rbcv77n0a-79275) | Published |
 | 2025 | Perciani et al. *Assessment of Serra do Japi Conservation Using Remote Sensing Techniques Based on Geospatial Data Processing*. XXV Brazilian Symposium on Geoinformatics (GEOINFO 2025), INPE. Full paper and oral presentation; selected for the RBC special section | Presented |
 | 2025 | Perciani et al. *Avaliação da eficácia da conservação ambiental da Serra do Japi por meio de técnicas de sensoriamento remoto*. XXI Simpósio Brasileiro de Sensoriamento Remoto (SBSR 2025). Paper and poster | Presented |
 
@@ -190,14 +190,13 @@ The maps (Figures 1–4 and 6) were made in QGIS.
 Please cite the paper:
 
 > Perciani, B. Z., Nascimento, V. F., Vasconcelos, V. V., & Werneck, M. S. (2025). Geospatial
-> Assessment of the Serra do Japi Preservation, Restoration, and Recovery Zone Conservation through
-> NDVI-based spatiotemporal analysis, Jundiaí, São Paulo, Brazil. *Revista Brasileira de Cartografia*,
-> 77. https://doi.org/10.14393/rbcv77n0a-79275
+> Evaluation of the Serra do Japi Environmental Conservation through Remote Sensing Approaches.
+> *Revista Brasileira de Cartografia*, 77. https://doi.org/10.14393/rbcv77n0a-79275
 
 ```bibtex
 @article{Perciani2025RBC,
   author  = {Perciani, Bruno Zomignani and Nascimento, Victor Fernandez and Vasconcelos, Vitor Vieira and Werneck, M{\'a}rcio de Souza},
-  title   = {Geospatial Assessment of the {Serra do Japi} Preservation, Restoration, and Recovery Zone Conservation through {NDVI}-based spatiotemporal analysis, {Jundia{\'i}, S{\~a}o Paulo, Brazil}},
+  title   = {Geospatial Evaluation of the {Serra do Japi} Environmental Conservation through Remote Sensing Approaches},
   journal = {Revista Brasileira de Cartografia},
   volume  = {77},
   year    = {2025},
