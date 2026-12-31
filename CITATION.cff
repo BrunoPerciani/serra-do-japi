@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper below."
-title: "Geospatial Assessment of the Serra do Japi Preservation, Restoration, and Recovery Zone Conservation: code and data"
+title: "Geospatial Evaluation of the Serra do Japi Environmental Conservation through Remote Sensing Approaches: code and data"
 type: software
 license: MIT
 repository-code: "https://github.com/BrunoPerciani/serra-do-japi"
@@ -23,7 +23,7 @@ authors:
     affiliation: "Universidade Federal do ABC (UFABC)"
 preferred-citation:
   type: article
-  title: "Geospatial Assessment of the Serra do Japi Preservation, Restoration, and Recovery Zone Conservation through NDVI-based spatiotemporal analysis, Jundiaí, São Paulo, Brazil"
+  title: "Geospatial Evaluation of the Serra do Japi Environmental Conservation through Remote Sensing Approaches"
   authors:
     - family-names: Perciani
       given-names: Bruno Zomignani
